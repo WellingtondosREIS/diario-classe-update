@@ -1,0 +1,15 @@
+{
+  "versao": "2.0.1",
+  "mensagem": "- Escolas com regras próprias: bimestres, trimestres, semestres ou unidades curriculares; média com pesos ou soma de pontos; conceitos.\n- Turmas, alunos (importação de planilha, Word, PDF), ficha do aluno e boletim individual.\n- Aulas e chamada com faltas parciais, % de faltas e limite por disciplina.\n- Notas com avaliações especiais, vistos, bônus e recuperação; cada avaliação tem um tipo (prova, trabalho, prática, seminário... ou outro digitado pelo professor).\n- Abertura mais rápida: o programa aparece já desenhado e as outras telas são montadas em segundo plano.\n- Licença igual à do Simulador: entrar só com o e-mail, teste grátis de 30 dias, licença assinada digitalmente que funciona até 7 dias sem internet (depois é obrigatório conectar), limite de computadores e plano/validade sempre à vista na barra de cima e no Dashboard.\n- Atualizações iguais às do Simulador: o programa lê sozinho o version.json do repositório público; quando sai versão nova, a janela de atualização abre (uma vez por versão) e o botão verde fica na barra de cima — também na tela de entrada.\n- Trocar entre modo claro/escuro, maximizar e restaurar a janela ficou cerca de 7x mais rápido.\n- Ocorrências, calendário com lembretes e alertas.\n- Relatórios: boletim, frequência mensal, conselho de classe e planilha Excel.\n- Backup automático, arquivo do ano e atualização automática.\n\n---\n**Qual baixar?** Windows: `DiarioClasse-Setup.exe` · macOS: `DiarioClasse-macOS.dmg` · Linux: `DiarioClasse-Linux.AppImage`",
+  "url_pagina": "https://github.com/WellingtondosREIS/diario-classe-update/releases/latest",
+  "url_download_windows": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.1/DiarioClasse-Setup.exe",
+  "sha256_windows": "385032785f8bf34f894c8f2fb62793f5ef8cba15235dc92e56c0955a8f125c4a",
+  "tamanho_windows": 27412535,
+  "url_download_macos": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.1/DiarioClasse-macOS.dmg",
+  "sha256_macos": "1555c690a8eef630aac55c42c9bd91282b31614a16da99f4e5d3bdb0fb9d2bf3",
+  "tamanho_macos": 39622730,
+  "url_download_linux": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.1/DiarioClasse-Linux.AppImage",
+  "sha256_linux": "041517c4e7084614709546ec8ba111ee3e5695765f1cc6c220095b523df49f39",
+  "tamanho_linux": 49453560,
+  "url_download": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.1/DiarioClasse-Setup.exe"
+}
