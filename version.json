@@ -1,15 +1,15 @@
 {
-  "versao": "2.0.1",
-  "mensagem": "- Escolas com regras próprias: bimestres, trimestres, semestres ou unidades curriculares; média com pesos ou soma de pontos; conceitos.\n- Turmas, alunos (importação de planilha, Word, PDF), ficha do aluno e boletim individual.\n- Aulas e chamada com faltas parciais, % de faltas e limite por disciplina.\n- Notas com avaliações especiais, vistos, bônus e recuperação; cada avaliação tem um tipo (prova, trabalho, prática, seminário... ou outro digitado pelo professor).\n- Abertura mais rápida: o programa aparece já desenhado e as outras telas são montadas em segundo plano.\n- Licença igual à do Simulador: entrar só com o e-mail, teste grátis de 30 dias, licença assinada digitalmente que funciona até 7 dias sem internet (depois é obrigatório conectar), limite de computadores e plano/validade sempre à vista na barra de cima e no Dashboard.\n- Atualizações iguais às do Simulador: o programa lê sozinho o version.json do repositório público; quando sai versão nova, a janela de atualização abre (uma vez por versão) e o botão verde fica na barra de cima — também na tela de entrada.\n- Trocar entre modo claro/escuro, maximizar e restaurar a janela ficou cerca de 7x mais rápido.\n- Ocorrências, calendário com lembretes e alertas.\n- Relatórios: boletim, frequência mensal, conselho de classe e planilha Excel.\n- Backup automático, arquivo do ano e atualização automática.\n\n---\n**Qual baixar?** Windows: `DiarioClasse-Setup.exe` · macOS: `DiarioClasse-macOS.dmg` · Linux: `DiarioClasse-Linux.AppImage`",
+  "versao": "2.0.2",
+  "mensagem": "- Tela de acesso igual à do Simulador: um cartão só com Nome, Telefone e E-mail, com os botões Entrar, Criar teste grátis (30 dias) e Comprar licença, e mensagem de confirmação ao liberar.\n- A janela de atualização mostra só as novidades da versão.\n- Carga horária: informe as horas da UC, a duração de cada aula e quantas aulas por encontro; o programa calcula o total de aulas e mostra quantas já foram dadas, quantas faltam e quantos encontros ainda restam. Com os dias da semana (opcional, em ⚙ Ajustar para esta turma) também mostra o término previsto, pulando feriados.\n- Chamada com um quadradinho por aula do encontro: começa em branco; um clique marca presença (verde ✓), outro marca falta (vermelho ✗). Clique no nome para todas as aulas do aluno, ou no número da aula (1ª, 2ª…) para a turma toda. Ao salvar, avisa se ficou alguém sem marcar.\n- Ocorrências: os filtros ficam numa caixa própria “Filtrar a lista”, em cinza, com “Limpar filtros”, para não confundir com o quadro onde se escreve a anotação.\n- Botão “💬 Dúvidas e sugestões” (no pé da barra lateral e em Configurações): escreva a mensagem e envie pelo Gmail, por outro programa de e-mail ou copiando o texto.\n- Nova página ✅ Conferência: numa janela só, marque o que já lançou no sistema da escola — a chamada dia por dia (com a data), o conteúdo aula por aula (Aula 1, 2, 3… até o total da UC) e as notas de cada avaliação. O que já aconteceu e não foi marcado vira pendência. Tem “Marcar todas”, “Marcar as dadas”, “Igual à chamada”, “Tudo lançado” para várias turmas de uma vez, e o Dashboard avisa quando há pendências.\n\n---\n**Qual baixar?** Windows: `DiarioClasse-Setup.exe` · macOS: `DiarioClasse-macOS.dmg` · Linux: `DiarioClasse-Linux.AppImage`",
   "url_pagina": "https://github.com/WellingtondosREIS/diario-classe-update/releases/latest",
-  "url_download_windows": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.1/DiarioClasse-Setup.exe",
-  "sha256_windows": "385032785f8bf34f894c8f2fb62793f5ef8cba15235dc92e56c0955a8f125c4a",
-  "tamanho_windows": 27412535,
-  "url_download_macos": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.1/DiarioClasse-macOS.dmg",
-  "sha256_macos": "1555c690a8eef630aac55c42c9bd91282b31614a16da99f4e5d3bdb0fb9d2bf3",
-  "tamanho_macos": 39622730,
-  "url_download_linux": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.1/DiarioClasse-Linux.AppImage",
-  "sha256_linux": "041517c4e7084614709546ec8ba111ee3e5695765f1cc6c220095b523df49f39",
-  "tamanho_linux": 49453560,
-  "url_download": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.1/DiarioClasse-Setup.exe"
+  "url_download_windows": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.2/DiarioClasse-Setup.exe",
+  "sha256_windows": "c3ca79dec3f37dfb740909a88bba233b0baaf53ae63bae0d2d390178bc0c06fd",
+  "tamanho_windows": 27614796,
+  "url_download_macos": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.2/DiarioClasse-macOS.dmg",
+  "sha256_macos": "ae578c53b0f06da16580ce8d075b87c09002bb2e40b19717cd76ebaa544af649",
+  "tamanho_macos": 39639283,
+  "url_download_linux": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.2/DiarioClasse-Linux.AppImage",
+  "sha256_linux": "a201d83f888eaeea71a6f8b65d00e0444b0db4158fa45eda87fcbc18989e45ae",
+  "tamanho_linux": 49687032,
+  "url_download": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.2/DiarioClasse-Setup.exe"
 }
