@@ -1,15 +1,15 @@
 {
-  "versao": "2.0.2",
-  "mensagem": "- Tela de acesso igual à do Simulador: um cartão só com Nome, Telefone e E-mail, com os botões Entrar, Criar teste grátis (30 dias) e Comprar licença, e mensagem de confirmação ao liberar.\n- A janela de atualização mostra só as novidades da versão.\n- Carga horária: informe as horas da UC, a duração de cada aula e quantas aulas por encontro; o programa calcula o total de aulas e mostra quantas já foram dadas, quantas faltam e quantos encontros ainda restam. Com os dias da semana (opcional, em ⚙ Ajustar para esta turma) também mostra o término previsto, pulando feriados.\n- Chamada com um quadradinho por aula do encontro: começa em branco; um clique marca presença (verde ✓), outro marca falta (vermelho ✗). Clique no nome para todas as aulas do aluno, ou no número da aula (1ª, 2ª…) para a turma toda. Ao salvar, avisa se ficou alguém sem marcar.\n- Ocorrências: os filtros ficam numa caixa própria “Filtrar a lista”, em cinza, com “Limpar filtros”, para não confundir com o quadro onde se escreve a anotação.\n- Botão “💬 Dúvidas e sugestões” (no pé da barra lateral e em Configurações): escreva a mensagem e envie pelo Gmail, por outro programa de e-mail ou copiando o texto.\n- Nova página ✅ Conferência: numa janela só, marque o que já lançou no sistema da escola — a chamada dia por dia (com a data), o conteúdo aula por aula (Aula 1, 2, 3… até o total da UC) e as notas de cada avaliação. O que já aconteceu e não foi marcado vira pendência. Tem “Marcar todas”, “Marcar as dadas”, “Igual à chamada”, “Tudo lançado” para várias turmas de uma vez, e o Dashboard avisa quando há pendências.\n\n---\n**Qual baixar?** Windows: `DiarioClasse-Setup.exe` · macOS: `DiarioClasse-macOS.dmg` · Linux: `DiarioClasse-Linux.AppImage`",
+  "versao": "2.0.3",
+  "mensagem": "- Avaliação formada pela soma de outras: ex.: a A1 vale 35 e é composta por uma prova de 20 e um trabalho de 15. Crie as partes, depois crie a A1 e marque “Esta nota é a SOMA de outras avaliações?”. A nota da A1 é calculada sozinha (fica em azul, só para ver) e as partes deixam de contar duas vezes.\n- “Como conta” agora diz “Não entra na nota (só registro, ou parte de outra avaliação)”.\n\n---\n**Qual baixar?** Windows: `DiarioClasse-Setup.exe` · macOS: `DiarioClasse-macOS.dmg` · Linux: `DiarioClasse-Linux.AppImage`",
   "url_pagina": "https://github.com/WellingtondosREIS/diario-classe-update/releases/latest",
-  "url_download_windows": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.2/DiarioClasse-Setup.exe",
-  "sha256_windows": "c3ca79dec3f37dfb740909a88bba233b0baaf53ae63bae0d2d390178bc0c06fd",
-  "tamanho_windows": 27614796,
-  "url_download_macos": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.2/DiarioClasse-macOS.dmg",
-  "sha256_macos": "ae578c53b0f06da16580ce8d075b87c09002bb2e40b19717cd76ebaa544af649",
-  "tamanho_macos": 39639283,
-  "url_download_linux": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.2/DiarioClasse-Linux.AppImage",
-  "sha256_linux": "a201d83f888eaeea71a6f8b65d00e0444b0db4158fa45eda87fcbc18989e45ae",
-  "tamanho_linux": 49687032,
-  "url_download": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.2/DiarioClasse-Setup.exe"
+  "url_download_windows": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.3/DiarioClasse-Setup.exe",
+  "sha256_windows": "b18719c4de8aa7438959527e7f96a9cf36311017e638e002d2a65c16f2b1aa77",
+  "tamanho_windows": 27627174,
+  "url_download_macos": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.3/DiarioClasse-macOS.dmg",
+  "sha256_macos": "64a1bab896257b788e0cf1cda3075018b28a88d730bd54c08084113b8172fa1e",
+  "tamanho_macos": 39674536,
+  "url_download_linux": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.3/DiarioClasse-Linux.AppImage",
+  "sha256_linux": "633cfa447706484c800272e8621d42a8f390c18d4cbf36e2d8d3fb5b7ef763a7",
+  "tamanho_linux": 49695224,
+  "url_download": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.3/DiarioClasse-Setup.exe"
 }
