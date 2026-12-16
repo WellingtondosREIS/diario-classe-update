@@ -1,15 +1,15 @@
 {
-  "versao": "2.0.8",
-  "mensagem": "- Licença: com o programa aberto, ao chegar a data de vencimento ele confere na hora (antes podia levar até 6 horas).\n\n---\n**Qual baixar?** Windows: `DiarioClasse-Setup.exe` · macOS: `DiarioClasse-macOS.dmg` · Linux: `DiarioClasse-Linux.AppImage`",
+  "versao": "2.0.9",
+  "mensagem": "- Licença: com o programa aberto, ao chegar a data de vencimento ele confere na hora (antes podia levar até 6 horas).\n- Licença sem internet: atrasar o relógio do computador não estende mais a licença.\n- Os planos aparecem sempre com o nome do Supabase, em maiúsculas: TESTE, CORTESIA ou PREMIUM.\n- Dashboard avisa quando as cópias de segurança estão só no próprio computador, com botão para escolher uma pasta da nuvem (ou “Não mostrar mais”).\n\n---\n**Qual baixar?** Windows: `DiarioClasse-Setup.exe` · macOS: `DiarioClasse-macOS.dmg` · Linux: `DiarioClasse-Linux.AppImage`",
   "url_pagina": "https://github.com/WellingtondosREIS/diario-classe-update/releases/latest",
-  "url_download_windows": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.8/DiarioClasse-Setup.exe",
-  "sha256_windows": "c70f04aa33a9eb4060dc3ce8254ccc28461bfdf48018c9e483b7fc2530cc68bf",
-  "tamanho_windows": 28041957,
-  "url_download_macos": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.8/DiarioClasse-macOS.dmg",
-  "sha256_macos": "c0fd40ecdf4e155bcef80693d70c2b0206f48edc58ecb28c199837bb0ffd79dc",
-  "tamanho_macos": 40287796,
-  "url_download_linux": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.8/DiarioClasse-Linux.AppImage",
-  "sha256_linux": "9afcbab71f2c3ff7896e0e0346bfe9591167db9d445bbd554f8b9aed73d01213",
+  "url_download_windows": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.9/DiarioClasse-Setup.exe",
+  "sha256_windows": "625014ba5d5296cd1af905b552fe0f8c496016194a8c8a64510c7dc8cba80bfc",
+  "tamanho_windows": 28050550,
+  "url_download_macos": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.9/DiarioClasse-macOS.dmg",
+  "sha256_macos": "613977f709b1ae920a49d3da4aebd2cd88d4b4c7419fc9e1f65a8c8f56967cc0",
+  "tamanho_macos": 40175202,
+  "url_download_linux": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.9/DiarioClasse-Linux.AppImage",
+  "sha256_linux": "ddd24359d7bfcf2d61e5da73f660e0df4e832652338828de1958e8a9f6042220",
   "tamanho_linux": 50121208,
-  "url_download": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.8/DiarioClasse-Setup.exe"
+  "url_download": "https://github.com/WellingtondosREIS/diario-classe-update/releases/download/v2.0.9/DiarioClasse-Setup.exe"
 }
